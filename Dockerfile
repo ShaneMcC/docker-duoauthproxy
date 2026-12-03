@@ -19,8 +19,8 @@ RUN dnf install -y gcc make libffi-devel zlib-devel diffutils \
         tar python-devel procps
 
 # Build proxy
-ADD https://dl.duosecurity.com/duoauthproxy-6.8.1-src.tgz /tmp/duoauthproxy-716f7f5f3c23ed808d87b4c16dc3b76c.tgz
-RUN cd /tmp && tar -zxvf /tmp/duoauthproxy-716f7f5f3c23ed808d87b4c16dc3b76c.tgz && mv /tmp/duoauthproxy*/ /tmp/duoauthproxy
+ADD https://dl.duosecurity.com/duoauthproxy-6.8.2-src.tgz /tmp/duoauthproxy-898bda340c7c2b1cd26f4f00ea2f995f.tgz
+RUN cd /tmp && tar -zxvf /tmp/duoauthproxy-898bda340c7c2b1cd26f4f00ea2f995f.tgz && mv /tmp/duoauthproxy*/ /tmp/duoauthproxy
 RUN cd /tmp/duoauthproxy && make
 
 # Install Proxy
